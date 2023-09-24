@@ -24,4 +24,4 @@
 **அடி 3:** தீம்குத த த த தத த த  
 **அடி 4:** தீம்குத த த  
 
-நன்றி: நிமிரவு கலையகம்  (https://nimirvukalaiyagam.com/)
+நன்றி: நிமிர்வு கலையகம்  (https://nimirvukalaiyagam.com/)
