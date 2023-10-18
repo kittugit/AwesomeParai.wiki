@@ -29,7 +29,7 @@ Ref: https://www.youtube.com/watch?v=k0UycnglYKs&t=12s&ab_channel=Theekkathir
 Ref:: https://www.youtube.com/watch?v=bFypTle5JPw&ab_channel=PuduvaiAdavukalaikuzhu
 
 தீம்குத த த த தத த த  x 6 (நிலை 4 - அடி 3) - அடி மட்டும்    
-தீம்குத த த த தத த த  x 4 (நிலை 4 - அடி 3) - அடி + அடவு
+தீம்குத த த த தத த த  x 4 (நிலை 4 - அடி 3) - அடி + அடவு  
 தீம்குத த த (நிலை 4 - அடி 4)... ஹேய்  
 தீம் தீம் தீம் தீம்-தீம் தீம்  
 தீம்கு-தகுகு தகுகு தகு x3 (மெதுவான அடி)  
