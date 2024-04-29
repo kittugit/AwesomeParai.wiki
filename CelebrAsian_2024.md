@@ -16,7 +16,7 @@
 தி தகுகு திகு தகுகு  (நிலை 2 அடி 2) https://youtu.be/125WLrCnHW4?si=eUn5xGqFusgghsPX&t=135 ஹேய்   
 தி-கு தகுகு திகு தகுகு https://youtu.be/125WLrCnHW4?si=CWYunmlxzKzIjfkj&t=175  ஹேய்  
 
-தீம் தகு-த தகு-த தகு தகுகு தகு  (நிலை 3  அடி 1)  https://youtu.be/k0UycnglYKs?si=0XMmjb5zZhIIOg0N&t=592   
+தீம் தகு த-தகு த-தகு தகுகு தகு  (நிலை 3  அடி 1)  https://youtu.be/k0UycnglYKs?si=0XMmjb5zZhIIOg0N&t=592   
 திகு திகு தகுகு தகு (நிலை 3  அடி 2)  
 
 திகு தகுகு தகுகு தகு (நிலை 2   அடி 4))  பறை பறை பறை பறை  https://youtu.be/k0UycnglYKs?si=RTuzKQLWGg1GxDrR&t=763  ஹேய்  (இ.அ)  
