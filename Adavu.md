@@ -1,4 +1,4 @@
-Thullal
+நிலை 2 அடி 3: தீம் கு தகுகு தகுகு தகு  
 
 1 - https://youtu.be/m3k-5_n1hQ0?si=R1FhDXMuRjm1mU5g&t=155  
 2 - https://youtu.be/m3k-5_n1hQ0?si=R1FhDXMuRjm1mU5g&t=171  
@@ -10,6 +10,7 @@ Thullal
 8 - https://youtu.be/DnQOJIc-EOM?si=pE93LhdiPK5oBD-g&t=403  
 9 - https://youtu.be/125WLrCnHW4?si=Eimh2rRAQ9mqC6Sr&t=233  
 
+நிலை 1 அடி 4: தகுகு தகு  
 https://youtu.be/DnQOJIc-EOM?si=pb1Yje_8QQGgDdmT&t=345  
 https://youtu.be/DnQOJIc-EOM?si=pb1Yje_8QQGgDdmT&t=360  
 
