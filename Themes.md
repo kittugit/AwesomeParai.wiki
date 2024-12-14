@@ -1,4 +1,4 @@
-- Nila Adigal
+- Nilai Adigal
 - Parai + Thudumbu 
 - Parai + Bharatham 
 - Thudumbu + Thudumbatam
